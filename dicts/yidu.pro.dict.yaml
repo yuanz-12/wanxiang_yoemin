@@ -717,6 +717,7 @@ sort: by_weight
 太监	tài;dd jian;lm	4327
 废话	fèi;gy hua;yu	18287
 姥爷	lǎo;nl yé;fe	3403
+把式	bǎ;fb shì;yg	317
 #《现代汉语词典》中注口语读音兼容
 碧油油	bì;wu yōu;dy yōu;dy	100
 沉甸甸	chén;dj diān;bt diān;bt	100
@@ -1180,6 +1181,8 @@ sort: by_weight
 青山郭外斜	qiāng;fo shān;kl guō;we wài;xb xiá;rd	1
 远上寒山石径斜	yuǎn;zy shàng;ba hán;bd shān;kl shí;ak jìng;rj xié;rd	1
 远上寒山石径斜	yuǎn;zy shàng;ba hán;bd shān;kl shí;ak jìng;rj xiá;rd	1
+竹溪村路板桥斜	zhú;gg xī;dd cūn;mc lù;zk bǎn;my qiáo;ml xié;rd	1
+竹溪村路板桥斜	zhú;gg xī;dd cūn;mc lù;zk bǎn;my qiáo;ml xiá;rd	1
 北斗阑干南斗斜	běi;lb dǒu;ud lán;mj gān;au nán;ug dǒu;ud xié;rd	1
 北斗阑干南斗斜	běi;lb dǒu;ud lán;mj gān;au nán;ug dǒu;ud xiá;rd	1
 寒食东风御柳斜	hán;bd shí;rg dōng;ax fēng;jx yù;re liǔ;me xié;rd	1
@@ -1226,6 +1229,7 @@ sort: by_weight
 董存瑞	dǒng;cv cún;uz shuì;we	267
 瑞士	shuì;we shì;ua	14915
 瑞典	shuì;we diǎn;qb	9913
+土着	tǔ;ua zhuó;yo	4594
 #变调兼容
 哪里	ná;ke lǐ;tt	50981
 允许	yún;se xǔ;yw	45028
@@ -1353,6 +1357,8 @@ sort: by_weight
 契阔谈䜩	qiè;fd kuò;mu tán;yh yàn;yh	16
 契阔谈讌	qì;fd kuò;mu tán;yh yàn;yh	10
 契阔谈讌	qiè;fd kuò;mu tán;yh yàn;yh	10
+张僧繇	zhāng;gi sēng;ro yóu;vx	93
+张僧繇	zhāng;gi sēng;ro yáo;vx	93
 #其他万象词库不收的普通多音词
 妻子	qī;un zi;la	39589
 要求	yào;xn qiú;au,ad	321928
