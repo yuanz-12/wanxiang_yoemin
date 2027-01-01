@@ -999,10 +999,16 @@ sort: by_weight
 公钥	gōng;bs yào;jo	2207
 私钥	sī;hs yuè;jo	2474
 私钥	sī;hs yào;jo	2474
+之钥	zhī;dn yuè;jo	125
+之钥	zhī;dn yào;jo	125
 确凿	què;uy zuò;yg	951
 #破音异读兼容
 骑兵	qí;mk bīng;qb	11084
 骑兵	jì;mk bīng;qb	11084
+骑军	qí;mk jūn;bi	1
+骑军	jì;mk jūn;bi	1
+骑将	qí;mk jiàng;lc	1
+骑将	jì;mk jiàng;lc	1
 骑士	qí;mk shì;ua	7218
 骑士	jì;mk shì;ua	7218
 骑乘	qí;mk shèng;qr	888
@@ -1224,11 +1230,12 @@ sort: by_weight
 馨	xīng;to	2
 秘密	bì;hb mì;bu	23164
 神秘	shén;pu bì;hb	19013
+奥秘	ào;pd bì;hb	1
 便秘	biàn;rg bì;hb	5153
 瑞金	shuì;we jīn;rb	650
 董存瑞	dǒng;cv cún;uz shuì;we	267
-瑞士	shuì;we shì;ua	14915
-瑞典	shuì;we diǎn;qb	9913
+瑞士	shuì;we shì;ua	14
+瑞典	shuì;we diǎn;qb	99
 土着	tǔ;ua zhuó;yo	4594
 #变调兼容
 哪里	ná;ke lǐ;tt	50981
